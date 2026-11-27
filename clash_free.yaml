@@ -35,107 +35,114 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·599ms
+- name: 🇺🇸美国·403ms
   type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·602ms
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+- name: 🇳🇱荷兰·547ms
   type: ss
   server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·611ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·620ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·700ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·702ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🌐未知·1270ms
-  type: vless
-  server: 196.198.111.179
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  servername: api-6b04608f.adhil.uk
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇳🇱荷兰·1526ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1567ms
+- name: 🇳🇱荷兰·553ms
   type: ss
   server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1636ms
+- name: 🇩🇪德国·556ms
+  type: ss
+  server: 47.254.128.109
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱荷兰·592ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·592ms·2
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·594ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·595ms
   type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·1859ms
-  type: hysteria2
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- name: 🇬🇧英国·2053ms
-  type: vless
-  server: 136.148.83.70
+- name: 🇳🇱荷兰·595ms·2
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·599ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·631ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·639ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·713ms
+  type: trojan
+  server: 66.163.114.45
   port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
-  tls: true
-  servername: aszbk-ru-78dc.my-fade.cloud
-  network: tcp
-- name: 🇺🇸美国·2172ms
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: cdn.findconnectwithemployersandbuildprofessionalnetwork.com
+  skip-cert-verify: false
+- name: 🇺🇸美国·756ms
   type: trojan
   server: 66.163.114.166
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: blog.findconnectwithemployersandbuildprofessionalnetwork.com
   skip-cert-verify: false
-- name: 🇷🇺俄罗斯·2203ms
-  type: vless
-  server: 196.240.125.244
-  port: 8443
-  uuid: 0173d52e-8e1b-4681-831e-11529677b72f
-  tls: true
-  servername: api-v1-6b07048f.vmagnum.win
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇳🇱荷兰·2607ms
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🌐未知·2993ms
+- name: 🇺🇸美国·817ms
+  type: trojan
+  server: 169.197.140.245
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  skip-cert-verify: true
+- name: 🇩🇪德国·850ms
+  type: trojan
+  server: 193.108.119.29
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: blog.iloverussia2026.com
+  skip-cert-verify: false
+- name: 🇺🇸美国·881ms
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: false
+- name: 🌐未知·1400ms
   type: vless
   server: ns2.irts.lol
   port: 443
@@ -143,63 +150,81 @@ proxies:
   tls: true
   servername: ns2.irts.lol
   network: tcp
-- name: 🇬🇧英国·4125ms
+- name: 🇩🇪德国·2510ms
   type: vless
-  server: 136.148.83.71
-  port: 443
-  uuid: 00000000-0000-0001-0000-000000000000
+  server: 147.93.171.8
+  port: 8443
+  uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
   tls: true
-  servername: wccfu-ru-79dc.my-fade.cloud
-  network: tcp
+  servername: 147-93-171-8.sslip.io
+  network: ws
   ws-opts:
-    path: /
+    path: /vpn-live
     headers:
-      Host: wccfu-ru-79dc.my-fade.cloud
+      Host: 147-93-171-8.sslip.io
+- name: 🇨🇦加拿大·4242ms
+  type: vless
+  server: 104.16.111.102
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
+  - 🇺🇸美国·403ms
+  - 🇳🇱荷兰·547ms
+  - 🇳🇱荷兰·553ms
+  - 🇩🇪德国·556ms
+  - 🇳🇱荷兰·592ms
+  - 🇳🇱荷兰·592ms·2
+  - 🇳🇱荷兰·594ms
+  - 🇳🇱荷兰·595ms
+  - 🇳🇱荷兰·595ms·2
   - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·602ms
-  - 🇳🇱荷兰·611ms
-  - 🇳🇱荷兰·620ms
-  - 🇳🇱荷兰·700ms
-  - 🇳🇱荷兰·702ms
-  - 🌐未知·1270ms
-  - 🇳🇱荷兰·1526ms
-  - 🇳🇱荷兰·1567ms
-  - 🇳🇱荷兰·1636ms
-  - 🇺🇸美国·1859ms
-  - 🇬🇧英国·2053ms
-  - 🇺🇸美国·2172ms
-  - 🇷🇺俄罗斯·2203ms
-  - 🇳🇱荷兰·2607ms
-  - 🌐未知·2993ms
-  - 🇬🇧英国·4125ms
+  - 🇳🇱荷兰·631ms
+  - 🇳🇱荷兰·639ms
+  - 🇺🇸美国·713ms
+  - 🇺🇸美国·756ms
+  - 🇺🇸美国·817ms
+  - 🇩🇪德国·850ms
+  - 🇺🇸美国·881ms
+  - 🌐未知·1400ms
+  - 🇩🇪德国·2510ms
+  - 🇨🇦加拿大·4242ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
+  - 🇺🇸美国·403ms
+  - 🇳🇱荷兰·547ms
+  - 🇳🇱荷兰·553ms
+  - 🇩🇪德国·556ms
+  - 🇳🇱荷兰·592ms
+  - 🇳🇱荷兰·592ms·2
+  - 🇳🇱荷兰·594ms
+  - 🇳🇱荷兰·595ms
+  - 🇳🇱荷兰·595ms·2
   - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·602ms
-  - 🇳🇱荷兰·611ms
-  - 🇳🇱荷兰·620ms
-  - 🇳🇱荷兰·700ms
-  - 🇳🇱荷兰·702ms
-  - 🌐未知·1270ms
-  - 🇳🇱荷兰·1526ms
-  - 🇳🇱荷兰·1567ms
-  - 🇳🇱荷兰·1636ms
-  - 🇺🇸美国·1859ms
-  - 🇬🇧英国·2053ms
-  - 🇺🇸美国·2172ms
-  - 🇷🇺俄罗斯·2203ms
-  - 🇳🇱荷兰·2607ms
-  - 🌐未知·2993ms
-  - 🇬🇧英国·4125ms
+  - 🇳🇱荷兰·631ms
+  - 🇳🇱荷兰·639ms
+  - 🇺🇸美国·713ms
+  - 🇺🇸美国·756ms
+  - 🇺🇸美国·817ms
+  - 🇩🇪德国·850ms
+  - 🇺🇸美国·881ms
+  - 🌐未知·1400ms
+  - 🇩🇪德国·2510ms
+  - 🇨🇦加拿大·4242ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
