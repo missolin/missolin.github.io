@@ -35,98 +35,109 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·600ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·622ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·634ms
+- name: 🇳🇱荷兰·615ms
   type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·712ms
+- name: 🇳🇱荷兰·643ms
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·692ms
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·715ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·754ms
   type: trojan
   server: 66.163.114.45
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: cdn.findconnectwithemployersandbuildprofessionalnetwork.com
   skip-cert-verify: false
-- name: 🇳🇱荷兰·741ms
+- name: 🇺🇸美国·771ms
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·746ms
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·827ms
-  type: trojan
-  server: 169.197.140.245
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com
-  skip-cert-verify: false
-- name: 🇺🇸美国·831ms
-  type: trojan
-  server: 66.163.114.166
-  port: 443
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: blog.findconnectwithemployersandbuildprofessionalnetwork.com
-  skip-cert-verify: false
-- name: 🇩🇪德国·922ms
-  type: ss
-  server: 47.254.167.157
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪德国·1011ms
+  server: 143.20.71.68
+  port: 28014
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+- name: 🇩🇪德国·998ms
   type: trojan
   server: 193.108.119.29
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
   sni: blog.iloverussia2026.com
   skip-cert-verify: false
-- name: 🇺🇸美国·1048ms
+- name: 🇺🇸美国·1169ms
   type: trojan
-  server: 169.197.140.214
+  server: 169.197.140.245
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com
-  skip-cert-verify: false
-- name: 🇺🇸美国·1316ms
-  type: hysteria2
-  server: uk-tube-01.stre4m.net
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- name: 🇳🇱荷兰·1458ms
+  sni: www.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  skip-cert-verify: true
+- name: 🇺🇸美国·1171ms
+  type: trojan
+  server: 216.152.156.42
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: 216.152.156.42
+  skip-cert-verify: true
+- name: 🇷🇺俄罗斯·1270ms
+  type: vless
+  server: 196.240.125.12
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  servername: api-v2-6b09ce88.vmagnum.win
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🌐未知·1453ms
+  type: vless
+  server: 196.198.111.166
+  port: 8443
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🇳🇱荷兰·1523ms
   type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·2106ms
+- name: 🇺🇸美国·1632ms
   type: trojan
-  server: 193.108.119.96
+  server: 66.163.114.166
   port: 443
   password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  sni: learn.iloverussia2026.com
+  sni: blog.findconnectwithemployersandbuildprofessionalnetwork.com
   skip-cert-verify: false
-- name: 🇬🇧英国·2125ms
+- name: 🇳🇱荷兰·1662ms
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·1922ms
+  type: hysteria2
+  server: 135.126.21.107
+  port: 443
+  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
+  sni: de2-balance.rezproffx.ru
+  skip-cert-verify: false
+- name: 🇬🇧英国·2055ms
   type: vless
   server: 136.148.83.71
   port: 443
@@ -134,47 +145,140 @@ proxies:
   tls: true
   servername: wccfu-ru-79dc.my-fade.cloud
   network: tcp
+  ws-opts:
+    path: /
+    headers:
+      Host: wccfu-ru-79dc.my-fade.cloud
+- name: 🇺🇸美国·2599ms
+  type: ss
+  server: waic.pro.main.sys-metric-report.com
+  port: 28014
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+- name: 🇫🇷法国·3077ms
+  type: vless
+  server: 185.16.110.62
+  port: 2052
+  uuid: 85432578-96fd-4613-a255-e235a81cc94b
+  tls: false
+  network: ws
+  ws-opts:
+    path: /?ed=2052
+    headers:
+      Host: cd90.u8o.lol
+- name: 🇬🇧英国·3305ms
+  type: vless
+  server: 136.148.83.70
+  port: 443
+  uuid: 00000000-0000-0001-0000-000000000000
+  tls: true
+  servername: aszbk-ru-78dc.my-fade.cloud
+  network: tcp
+- name: 🇺🇸美国·3944ms
+  type: trojan
+  server: 169.197.140.214
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: courses.discoverfreshgraduatejobsstartyourprofessionaljourney.com
+  skip-cert-verify: false
+- name: 🇳🇱荷兰·3989ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪德国·4026ms
+  type: trojan
+  server: 193.108.119.96
+  port: 443
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  sni: learn.iloverussia2026.com
+  skip-cert-verify: false
+- name: 🇨🇦加拿大·4228ms
+  type: vless
+  server: 104.24.0.1
+  port: 443
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  tls: true
+  servername: jp3.yohototo.top
+  network: ws
+  ws-opts:
+    path: /tyxyws
+    headers:
+      Host: jp3.yohototo.top
+- name: 🇳🇱荷兰·4597ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·4672ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·600ms
-  - 🇳🇱荷兰·622ms
-  - 🇳🇱荷兰·634ms
-  - 🇺🇸美国·712ms
-  - 🇳🇱荷兰·741ms
-  - 🇳🇱荷兰·746ms
-  - 🇺🇸美国·827ms
-  - 🇺🇸美国·831ms
-  - 🇩🇪德国·922ms
-  - 🇩🇪德国·1011ms
-  - 🇺🇸美国·1048ms
-  - 🇺🇸美国·1316ms
-  - 🇳🇱荷兰·1458ms
-  - 🇩🇪德国·2106ms
-  - 🇬🇧英国·2125ms
+  - 🇳🇱荷兰·615ms
+  - 🇳🇱荷兰·643ms
+  - 🇳🇱荷兰·692ms
+  - 🇳🇱荷兰·715ms
+  - 🇺🇸美国·754ms
+  - 🇺🇸美国·771ms
+  - 🇩🇪德国·998ms
+  - 🇺🇸美国·1169ms
+  - 🇺🇸美国·1171ms
+  - 🇷🇺俄罗斯·1270ms
+  - 🌐未知·1453ms
+  - 🇳🇱荷兰·1523ms
+  - 🇺🇸美国·1632ms
+  - 🇳🇱荷兰·1662ms
+  - 🇺🇸美国·1922ms
+  - 🇬🇧英国·2055ms
+  - 🇺🇸美国·2599ms
+  - 🇫🇷法国·3077ms
+  - 🇬🇧英国·3305ms
+  - 🇺🇸美国·3944ms
+  - 🇳🇱荷兰·3989ms
+  - 🇩🇪德国·4026ms
+  - 🇨🇦加拿大·4228ms
+  - 🇳🇱荷兰·4597ms
+  - 🇳🇱荷兰·4672ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·600ms
-  - 🇳🇱荷兰·622ms
-  - 🇳🇱荷兰·634ms
-  - 🇺🇸美国·712ms
-  - 🇳🇱荷兰·741ms
-  - 🇳🇱荷兰·746ms
-  - 🇺🇸美国·827ms
-  - 🇺🇸美国·831ms
-  - 🇩🇪德国·922ms
-  - 🇩🇪德国·1011ms
-  - 🇺🇸美国·1048ms
-  - 🇺🇸美国·1316ms
-  - 🇳🇱荷兰·1458ms
-  - 🇩🇪德国·2106ms
-  - 🇬🇧英国·2125ms
+  - 🇳🇱荷兰·615ms
+  - 🇳🇱荷兰·643ms
+  - 🇳🇱荷兰·692ms
+  - 🇳🇱荷兰·715ms
+  - 🇺🇸美国·754ms
+  - 🇺🇸美国·771ms
+  - 🇩🇪德国·998ms
+  - 🇺🇸美国·1169ms
+  - 🇺🇸美国·1171ms
+  - 🇷🇺俄罗斯·1270ms
+  - 🌐未知·1453ms
+  - 🇳🇱荷兰·1523ms
+  - 🇺🇸美国·1632ms
+  - 🇳🇱荷兰·1662ms
+  - 🇺🇸美国·1922ms
+  - 🇬🇧英国·2055ms
+  - 🇺🇸美国·2599ms
+  - 🇫🇷法国·3077ms
+  - 🇬🇧英国·3305ms
+  - 🇺🇸美国·3944ms
+  - 🇳🇱荷兰·3989ms
+  - 🇩🇪德国·4026ms
+  - 🇨🇦加拿大·4228ms
+  - 🇳🇱荷兰·4597ms
+  - 🇳🇱荷兰·4672ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
