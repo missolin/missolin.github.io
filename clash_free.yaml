@@ -35,86 +35,116 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·590ms
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·593ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·620ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·631ms
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·640ms
-  type: ss
-  server: 47.254.143.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱荷兰·701ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·716ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇭🇰香港·1071ms
-  type: hysteria2
-  server: 23.141.172.229
-  port: 50541
-  password: ePPsH1bMFD
-  skip-cert-verify: true
-- name: 🇩🇪德国·1154ms
-  type: ss
-  server: 8.211.50.195
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱荷兰·1290ms
+- name: 🇯🇵日本·507ms
+  type: vmess
+  server: 8wgwtvh-g03.jp05-h6-vm0.entry.fr0528.art
+  port: 46484
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+  alterId: 1
+  cipher: auto
+  tls: false
+- name: 🇯🇵日本·528ms
+  type: vmess
+  server: 8wqz1eh-g03.jp02-e3-vm0.entry.fr0528.art
+  port: 11775
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+  alterId: 1
+  cipher: auto
+  tls: false
+- name: 🇳🇱荷兰·562ms
   type: ss
   server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1366ms
+- name: 🇳🇱荷兰·582ms
   type: ss
-  server: 202.50.253.36
+  server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1443ms
+- name: 🇳🇱荷兰·585ms
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇸🇬新加坡·1744ms
-  type: trojan
-  server: 173.234.15.84
-  port: 48994
-  password: Z5lvhmLqSc
-  sni: 173.234.15.84
-  skip-cert-verify: true
-- name: 🇳🇱荷兰·2367ms
+- name: 🇳🇱荷兰·595ms
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·597ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·630ms
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·640ms
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·645ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·667ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇯🇵日本·734ms
+  type: vmess
+  server: zr2fteh-g03.jp06-jz-vm0.entry.fr0528.art
+  port: 28785
+  uuid: 9b46460c-cc69-30a9-be58-73ddd1d9dff9
+  alterId: 1
+  cipher: auto
+  tls: true
+- name: 🇩🇪德国·808ms
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇨🇦加拿大·1029ms
+  type: vless
+  server: 151.101.129.242
+  port: 443
+  uuid: 2497c739-697d-43e4-bef7-ed1a6e8e5c91
+  tls: true
+  servername: minimize-evenness.cdn-content.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: minimize-evenness.cdn-content.com
+- name: 🇸🇪瑞典·1136ms
+  type: vless
+  server: angel.wowwow851.ir
+  port: 20873
+  uuid: a6890bb5-7821-4687-96e2-6041ce2d239b
+  tls: false
+  network: tcp
+- name: 🇩🇪德国·1431ms
+  type: ss
+  server: 47.254.171.1
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱荷兰·1471ms
   type: ss
   server: 202.50.253.90
   port: 19999
@@ -125,40 +155,46 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·590ms
-  - 🇳🇱荷兰·593ms
-  - 🇳🇱荷兰·620ms
-  - 🇳🇱荷兰·631ms
-  - 🇩🇪德国·640ms
-  - 🇳🇱荷兰·701ms
-  - 🇳🇱荷兰·716ms
-  - 🇭🇰香港·1071ms
-  - 🇩🇪德国·1154ms
-  - 🇳🇱荷兰·1290ms
-  - 🇳🇱荷兰·1366ms
-  - 🇳🇱荷兰·1443ms
-  - 🇸🇬新加坡·1744ms
-  - 🇳🇱荷兰·2367ms
+  - 🇯🇵日本·507ms
+  - 🇯🇵日本·528ms
+  - 🇳🇱荷兰·562ms
+  - 🇳🇱荷兰·582ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·595ms
+  - 🇳🇱荷兰·597ms
+  - 🇳🇱荷兰·630ms
+  - 🇳🇱荷兰·640ms
+  - 🇳🇱荷兰·645ms
+  - 🇳🇱荷兰·667ms
+  - 🇯🇵日本·734ms
+  - 🇩🇪德国·808ms
+  - 🇨🇦加拿大·1029ms
+  - 🇸🇪瑞典·1136ms
+  - 🇩🇪德国·1431ms
+  - 🇳🇱荷兰·1471ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·590ms
-  - 🇳🇱荷兰·593ms
-  - 🇳🇱荷兰·620ms
-  - 🇳🇱荷兰·631ms
-  - 🇩🇪德国·640ms
-  - 🇳🇱荷兰·701ms
-  - 🇳🇱荷兰·716ms
-  - 🇭🇰香港·1071ms
-  - 🇩🇪德国·1154ms
-  - 🇳🇱荷兰·1290ms
-  - 🇳🇱荷兰·1366ms
-  - 🇳🇱荷兰·1443ms
-  - 🇸🇬新加坡·1744ms
-  - 🇳🇱荷兰·2367ms
+  - 🇯🇵日本·507ms
+  - 🇯🇵日本·528ms
+  - 🇳🇱荷兰·562ms
+  - 🇳🇱荷兰·582ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·595ms
+  - 🇳🇱荷兰·597ms
+  - 🇳🇱荷兰·630ms
+  - 🇳🇱荷兰·640ms
+  - 🇳🇱荷兰·645ms
+  - 🇳🇱荷兰·667ms
+  - 🇯🇵日本·734ms
+  - 🇩🇪德国·808ms
+  - 🇨🇦加拿大·1029ms
+  - 🇸🇪瑞典·1136ms
+  - 🇩🇪德国·1431ms
+  - 🇳🇱荷兰·1471ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
