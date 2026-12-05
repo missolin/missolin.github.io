@@ -35,140 +35,84 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·577ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·581ms
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·581ms
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱荷兰·592ms
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·593ms
+- name: 🇳🇱荷兰·644ms
   type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·603ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·618ms
+- name: 🇳🇱荷兰·646ms
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·622ms
+- name: 🇩🇪德国·651ms
+  type: ss
+  server: 47.254.143.169
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱荷兰·654ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·709ms
   type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·651ms
+- name: 🇳🇱荷兰·712ms
   type: ss
   server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·1176ms
-  type: vless
-  server: 8.6.112.4
-  port: 8080
-  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
-  tls: false
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: free.nadun.store
-- name: 🇳🇱荷兰·1415ms
+- name: 🇳🇱荷兰·740ms
   type: ss
-  server: 202.50.253.18
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1929ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·2051ms
-  type: ss
-  server: 47.254.183.65
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇺🇸美国·2730ms
+- name: 🇷🇺俄罗斯·985ms
   type: vless
-  server: 170.114.52.2
-  port: 443
-  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  server: nl.alpheratzz.org
+  port: 8443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
   tls: true
-  servername: matrix.phonicsindia.mobi
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: matrix.phonicsindia.mobi
+  servername: api-v1-6b10251e.vmagnum.win
+  flow: xtls-rprx-vision
+  network: tcp
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·577ms
-  - 🇳🇱荷兰·581ms
-  - 🇩🇪德国·581ms
-  - 🇳🇱荷兰·592ms
-  - 🇳🇱荷兰·593ms
-  - 🇳🇱荷兰·603ms
-  - 🇳🇱荷兰·618ms
-  - 🇳🇱荷兰·622ms
-  - 🇳🇱荷兰·651ms
-  - 🇺🇸美国·1176ms
-  - 🇳🇱荷兰·1415ms
-  - 🇳🇱荷兰·1929ms
-  - 🇩🇪德国·2051ms
-  - 🇺🇸美国·2730ms
+  - 🇳🇱荷兰·644ms
+  - 🇳🇱荷兰·646ms
+  - 🇩🇪德国·651ms
+  - 🇳🇱荷兰·654ms
+  - 🇳🇱荷兰·709ms
+  - 🇳🇱荷兰·712ms
+  - 🇳🇱荷兰·740ms
+  - 🇷🇺俄罗斯·985ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·577ms
-  - 🇳🇱荷兰·581ms
-  - 🇩🇪德国·581ms
-  - 🇳🇱荷兰·592ms
-  - 🇳🇱荷兰·593ms
-  - 🇳🇱荷兰·603ms
-  - 🇳🇱荷兰·618ms
-  - 🇳🇱荷兰·622ms
-  - 🇳🇱荷兰·651ms
-  - 🇺🇸美国·1176ms
-  - 🇳🇱荷兰·1415ms
-  - 🇳🇱荷兰·1929ms
-  - 🇩🇪德国·2051ms
-  - 🇺🇸美国·2730ms
+  - 🇳🇱荷兰·644ms
+  - 🇳🇱荷兰·646ms
+  - 🇩🇪德国·651ms
+  - 🇳🇱荷兰·654ms
+  - 🇳🇱荷兰·709ms
+  - 🇳🇱荷兰·712ms
+  - 🇳🇱荷兰·740ms
+  - 🇷🇺俄罗斯·985ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
