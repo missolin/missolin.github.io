@@ -35,103 +35,61 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·565ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·581ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·588ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·612ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·621ms
+- name: 🇳🇱荷兰·577ms
   type: ss
   server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·666ms
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1349ms
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1366ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1385ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1426ms
+- name: 🇳🇱荷兰·581ms
   type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇨🇭瑞士·2791ms
-  type: vless
-  server: 194.147.173.117
+- name: 🇩🇪德国·581ms
+  type: ss
+  server: 47.254.171.1
   port: 443
-  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
-  tls: true
-  servername: uk1.connectsuite.org
-  network: ws
-  ws-opts:
-    path: /cdn-cgi/ws
-    headers:
-      Host: uk1.connectsuite.org
-- name: 🌐未知·2899ms
-  type: vless
-  server: cdn.plumstatic.com
-  port: 443
-  uuid: c9c0a897-3a9a-461d-9185-50654ed88180
-  tls: true
-  servername: cdn.plumstatic.com
-  network: ws
-  ws-opts:
-    path: /ws
-    headers:
-      Host: cdn.plumstatic.com
-- name: 🌐未知·4085ms
-  type: vless
-  server: 104.21.33.59
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
-  tls: true
-  servername: jp3.yohototo.top
-  network: ws
-  ws-opts:
-    path: /tyxyws
-    headers:
-      Host: jp3.yohototo.top
-- name: 🌐未知·4848ms
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇳🇱荷兰·592ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·593ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·603ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·618ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·622ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·651ms
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·1176ms
   type: vless
   server: 8.6.112.4
   port: 8080
@@ -142,45 +100,75 @@ proxies:
     path: /
     headers:
       Host: free.nadun.store
+- name: 🇳🇱荷兰·1415ms
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1929ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪德国·2051ms
+  type: ss
+  server: 47.254.183.65
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+- name: 🇺🇸美国·2730ms
+  type: vless
+  server: 170.114.52.2
+  port: 443
+  uuid: b19c62cc-f2c2-4895-aee1-978a0f58f8c8
+  tls: true
+  servername: matrix.phonicsindia.mobi
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: matrix.phonicsindia.mobi
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·565ms
+  - 🇳🇱荷兰·577ms
   - 🇳🇱荷兰·581ms
-  - 🇳🇱荷兰·588ms
-  - 🇳🇱荷兰·612ms
-  - 🇳🇱荷兰·621ms
-  - 🇳🇱荷兰·666ms
-  - 🇳🇱荷兰·1349ms
-  - 🇳🇱荷兰·1366ms
-  - 🇳🇱荷兰·1385ms
-  - 🇳🇱荷兰·1426ms
-  - 🇨🇭瑞士·2791ms
-  - 🌐未知·2899ms
-  - 🌐未知·4085ms
-  - 🌐未知·4848ms
+  - 🇩🇪德国·581ms
+  - 🇳🇱荷兰·592ms
+  - 🇳🇱荷兰·593ms
+  - 🇳🇱荷兰·603ms
+  - 🇳🇱荷兰·618ms
+  - 🇳🇱荷兰·622ms
+  - 🇳🇱荷兰·651ms
+  - 🇺🇸美国·1176ms
+  - 🇳🇱荷兰·1415ms
+  - 🇳🇱荷兰·1929ms
+  - 🇩🇪德国·2051ms
+  - 🇺🇸美国·2730ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·565ms
+  - 🇳🇱荷兰·577ms
   - 🇳🇱荷兰·581ms
-  - 🇳🇱荷兰·588ms
-  - 🇳🇱荷兰·612ms
-  - 🇳🇱荷兰·621ms
-  - 🇳🇱荷兰·666ms
-  - 🇳🇱荷兰·1349ms
-  - 🇳🇱荷兰·1366ms
-  - 🇳🇱荷兰·1385ms
-  - 🇳🇱荷兰·1426ms
-  - 🇨🇭瑞士·2791ms
-  - 🌐未知·2899ms
-  - 🌐未知·4085ms
-  - 🌐未知·4848ms
+  - 🇩🇪德国·581ms
+  - 🇳🇱荷兰·592ms
+  - 🇳🇱荷兰·593ms
+  - 🇳🇱荷兰·603ms
+  - 🇳🇱荷兰·618ms
+  - 🇳🇱荷兰·622ms
+  - 🇳🇱荷兰·651ms
+  - 🇺🇸美国·1176ms
+  - 🇳🇱荷兰·1415ms
+  - 🇳🇱荷兰·1929ms
+  - 🇩🇪德国·2051ms
+  - 🇺🇸美国·2730ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
