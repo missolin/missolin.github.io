@@ -35,203 +35,227 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·594ms
+- name: 🇹🇼台湾·345ms
+  type: trojan
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: false
+- name: 🇲🇾马来·479ms
   type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·594ms·2
+  server: 47.250.162.67
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇲🇾马来·483ms
   type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·599ms
+  server: 47.250.209.214
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇮🇪爱尔兰·528ms
   type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·606ms
+  server: 54.75.77.67
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+- name: 🇳🇱荷兰·536ms
   type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·613ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·622ms
-  type: ss
-  server: 8.209.100.119
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱荷兰·623ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·631ms
-  type: ss
-  server: 47.254.143.169
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱荷兰·637ms
+- name: 🇳🇱荷兰·547ms
   type: ss
   server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·641ms
+- name: 🇳🇱荷兰·555ms
   type: ss
-  server: 202.50.253.72
+  server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·642ms
+- name: 🇳🇱荷兰·597ms
   type: ss
-  server: 202.50.253.90
+  server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·657ms
+- name: 🇺🇸美国·642ms
   type: hysteria2
   server: 108.181.17.92
   port: 51993
   password: 2c366360-0333-4738-9423-6d5b378e3594
   sni: api.push.apple.com
   skip-cert-verify: true
-- name: 🇳🇱荷兰·693ms
+- name: 🇺🇸美国·644ms
+  type: hysteria2
+  server: 108.181.17.92
+  port: 52816
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: api.push.apple.com
+  skip-cert-verify: true
+- name: 🇺🇸美国·650ms
+  type: hysteria2
+  server: 108.181.9.242
+  port: 51768
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: 🇺🇸美国·653ms
+  type: vless
+  server: 104.18.32.1
+  port: 443
+  uuid: 80594c83-d684-48e5-a5fc-ee08fcba622c
+  tls: true
+  servername: vless.kingdudu.top
+  network: ws
+  ws-opts:
+    path: /vless-cf-ws
+    headers:
+      Host: vless.kingdudu.top
+- name: 🇳🇱荷兰·655ms
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·958ms
-  type: vless
-  server: 104.17.27.82
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-9ia.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-9ia.pages.dev
-- name: 🇷🇺俄罗斯·1029ms
-  type: vless
-  server: nl.alpheratzz.org
-  port: 8443
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇺🇸美国·1049ms
-  type: vless
-  server: 104.26.3.242
-  port: 2083
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-bnp.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bnp.pages.dev
-- name: 🇺🇸美国·1066ms
-  type: vless
-  server: 104.19.54.164
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-mlq.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-mlq.pages.dev
-- name: 🇺🇸美国·1103ms
-  type: vless
-  server: 172.66.208.113
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-8t5.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8t5.pages.dev
-- name: 🇺🇸美国·1224ms
-  type: vless
-  server: 104.17.132.83
+- name: 🇩🇪德国·668ms
+  type: ss
+  server: 107.151.141.97
   port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-54m.pages.dev
+  cipher: 2022-blake3-chacha20-poly1305
+  password: hoP8ftzPtTdmxjHsMrlUUfttNki14By/4IjOBl8mF0o=
+- name: 🇭🇰香港·745ms
+  type: hysteria2
+  server: 45.196.221.231
+  port: 50099
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: 🇺🇸美国·768ms
+  type: hysteria2
+  server: 108.181.17.92
+  port: 51430
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: api.push.apple.com
+  skip-cert-verify: true
+- name: 🇭🇰香港·806ms
+  type: hysteria2
+  server: 45.196.221.231
+  port: 52788
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: 🇺🇸美国·917ms
+  type: vless
+  server: www.fbi.gov
+  port: 2095
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: proxytunnel-54m.pages.dev
-- name: 🇺🇸美国·1250ms
+      Host: openapi.letmeshow.dpdns.org
+- name: 🇺🇸美国·957ms
   type: vless
-  server: 172.66.129.216
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-4qk.pages.dev
+  server: cloudflare-dns.com
+  port: 2095
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: proxytunnel-4qk.pages.dev
-- name: 🇺🇸美国·1266ms
-  type: vless
-  server: 104.19.59.238
+      Host: openapi.letmeshow.dpdns.org
+- name: 🇧🇷巴西·1015ms
+  type: hysteria2
+  server: 177.3.221.167
   port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-1yf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-1yf.pages.dev
-- name: 🇺🇸美国·1268ms
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  sni: de-reserv.alderfield.apruxdomain.xyz
+  skip-cert-verify: false
+- name: 🇦🇺澳洲·1050ms
+  type: hysteria2
+  server: 192.9.179.140
+  port: 51000
+  password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
+  sni: cn.cremedelamer.com
+  skip-cert-verify: true
+- name: 🇺🇸美国·1150ms
   type: vless
-  server: 104.19.2.56
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-dfq.pages.dev
+  server: 104.17.21.111
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: proxytunnel-dfq.pages.dev
-- name: 🇺🇸美国·1439ms
+      Host: free.nadun.store
+- name: 🇨🇦加拿大·1277ms
   type: vless
-  server: 104.18.45.39
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-7zl.pages.dev
+  server: www.temu.com
+  port: 2095
+  uuid: 86c50e3a-5b87-49dd-bd20-03c7f2735e40
+  tls: false
   network: ws
   ws-opts:
     path: /
     headers:
-      Host: proxytunnel-7zl.pages.dev
-- name: 🇷🇺俄罗斯·1480ms
+      Host: openapi.letmeshow.dpdns.org
+- name: 🇭🇰香港·1345ms
+  type: hysteria2
+  server: 45.196.221.231
+  port: 52891
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- name: 🇨🇦加拿大·1381ms
+  type: vless
+  server: 188.114.96.6
+  port: 8080
+  uuid: 990bf436-f1b9-4e7f-857d-14378acc4ae5
+  tls: false
+  network: ws
+  ws-opts:
+    headers:
+      Host: free.nadun.store
+- name: 🇳🇱荷兰·1577ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1581ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1591ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1597ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1597ms·2
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺俄罗斯·2859ms
   type: vless
   server: 196.240.125.230
   port: 8443
@@ -240,352 +264,79 @@ proxies:
   servername: api-v1-6b10251e.vmagnum.win
   flow: xtls-rprx-vision
   network: tcp
-- name: 🇺🇸美国·1645ms
-  type: vless
-  server: 172.67.64.155
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-eqt.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-eqt.pages.dev
-- name: 🇺🇸美国·1703ms
-  type: vless
-  server: 172.64.153.165
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-46z.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-46z.pages.dev
-- name: 🇧🇷巴西·1760ms
-  type: hysteria2
-  server: 177.3.221.167
-  port: 443
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  sni: de-reserv.alderfield.apruxdomain.xyz
-  skip-cert-verify: false
-- name: 🇺🇸美国·1804ms
-  type: vless
-  server: 172.66.214.19
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-4de.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4de.pages.dev
-- name: 🇺🇸美国·1811ms
-  type: vless
-  server: 104.18.33.126
-  port: 2083
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-2k1.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-2k1.pages.dev
-- name: 🇺🇸美国·1842ms
-  type: vless
-  server: 104.19.148.184
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-4qk.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4qk.pages.dev
-- name: 🇺🇸美国·2076ms
-  type: vless
-  server: 104.18.47.121
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-4ue.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-4ue.pages.dev
-- name: 🇸🇬新加坡·2105ms
-  type: vless
-  server: 52.77.202.153
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-8u4.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-8u4.pages.dev
-- name: 🇺🇸美国·2130ms
-  type: vless
-  server: 104.19.34.83
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-7lu.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-7lu.pages.dev
-- name: 🇺🇸美国·2215ms
-  type: vless
-  server: 104.19.148.78
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-bqw.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bqw.pages.dev
-- name: 🇸🇬新加坡·2304ms
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇺🇸美国·2357ms
-  type: vless
-  server: 8.35.211.113
-  port: 8443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-a0w.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-a0w.pages.dev
-- name: 🇩🇪德国·2486ms
-  type: ss
-  server: 47.254.171.1
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇺🇸美国·2726ms
-  type: vless
-  server: 104.19.32.213
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-7dc.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-7dc.pages.dev
-- name: 🇨🇦加拿大·2753ms
-  type: vless
-  server: 162.159.158.148
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-edh.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-edh.pages.dev
-- name: 🇺🇸美国·2864ms
-  type: vless
-  server: 104.16.218.136
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-mbf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-mbf.pages.dev
-- name: 🇺🇸美国·2921ms
-  type: vless
-  server: 104.19.51.96
-  port: 443
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-mbf.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-mbf.pages.dev
-- name: 🇺🇸美国·2955ms
-  type: vless
-  server: 172.64.67.84
-  port: 2053
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-bl3.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-bl3.pages.dev
-- name: 🇺🇸美国·3051ms
-  type: vless
-  server: 104.19.17.17
-  port: 2087
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-3au.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-3au.pages.dev
-- name: 🇺🇸美国·3141ms
-  type: vless
-  server: 104.26.0.18
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-9lm.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-9lm.pages.dev
-- name: 🇺🇸美国·3473ms
-  type: vless
-  server: 104.17.175.77
-  port: 2096
-  uuid: 0926cac2-cdb1-405a-9454-796585658a24
-  tls: true
-  servername: proxytunnel-46z.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: proxytunnel-46z.pages.dev
-- name: 🇭🇰香港·3958ms
-  type: hysteria2
-  server: 45.196.221.231
-  port: 52891
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  sni: iosapps.itunes.apple.com
-  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·594ms
-  - 🇳🇱荷兰·594ms·2
-  - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·606ms
-  - 🇳🇱荷兰·613ms
-  - 🇩🇪德国·622ms
-  - 🇳🇱荷兰·623ms
-  - 🇩🇪德国·631ms
-  - 🇳🇱荷兰·637ms
-  - 🇳🇱荷兰·641ms
-  - 🇳🇱荷兰·642ms
-  - 🇺🇸美国·657ms
-  - 🇳🇱荷兰·693ms
-  - 🇺🇸美国·958ms
-  - 🇷🇺俄罗斯·1029ms
-  - 🇺🇸美国·1049ms
-  - 🇺🇸美国·1066ms
-  - 🇺🇸美国·1103ms
-  - 🇺🇸美国·1224ms
-  - 🇺🇸美国·1250ms
-  - 🇺🇸美国·1266ms
-  - 🇺🇸美国·1268ms
-  - 🇺🇸美国·1439ms
-  - 🇷🇺俄罗斯·1480ms
-  - 🇺🇸美国·1645ms
-  - 🇺🇸美国·1703ms
-  - 🇧🇷巴西·1760ms
-  - 🇺🇸美国·1804ms
-  - 🇺🇸美国·1811ms
-  - 🇺🇸美国·1842ms
-  - 🇺🇸美国·2076ms
-  - 🇸🇬新加坡·2105ms
-  - 🇺🇸美国·2130ms
-  - 🇺🇸美国·2215ms
-  - 🇸🇬新加坡·2304ms
-  - 🇺🇸美国·2357ms
-  - 🇩🇪德国·2486ms
-  - 🇺🇸美国·2726ms
-  - 🇨🇦加拿大·2753ms
-  - 🇺🇸美国·2864ms
-  - 🇺🇸美国·2921ms
-  - 🇺🇸美国·2955ms
-  - 🇺🇸美国·3051ms
-  - 🇺🇸美国·3141ms
-  - 🇺🇸美国·3473ms
-  - 🇭🇰香港·3958ms
+  - 🇹🇼台湾·345ms
+  - 🇲🇾马来·479ms
+  - 🇲🇾马来·483ms
+  - 🇮🇪爱尔兰·528ms
+  - 🇳🇱荷兰·536ms
+  - 🇳🇱荷兰·547ms
+  - 🇳🇱荷兰·555ms
+  - 🇳🇱荷兰·597ms
+  - 🇺🇸美国·642ms
+  - 🇺🇸美国·644ms
+  - 🇺🇸美国·650ms
+  - 🇺🇸美国·653ms
+  - 🇳🇱荷兰·655ms
+  - 🇩🇪德国·668ms
+  - 🇭🇰香港·745ms
+  - 🇺🇸美国·768ms
+  - 🇭🇰香港·806ms
+  - 🇺🇸美国·917ms
+  - 🇺🇸美国·957ms
+  - 🇧🇷巴西·1015ms
+  - 🇦🇺澳洲·1050ms
+  - 🇺🇸美国·1150ms
+  - 🇨🇦加拿大·1277ms
+  - 🇭🇰香港·1345ms
+  - 🇨🇦加拿大·1381ms
+  - 🇳🇱荷兰·1577ms
+  - 🇳🇱荷兰·1581ms
+  - 🇳🇱荷兰·1591ms
+  - 🇳🇱荷兰·1597ms
+  - 🇳🇱荷兰·1597ms·2
+  - 🇷🇺俄罗斯·2859ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·594ms
-  - 🇳🇱荷兰·594ms·2
-  - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·606ms
-  - 🇳🇱荷兰·613ms
-  - 🇩🇪德国·622ms
-  - 🇳🇱荷兰·623ms
-  - 🇩🇪德国·631ms
-  - 🇳🇱荷兰·637ms
-  - 🇳🇱荷兰·641ms
-  - 🇳🇱荷兰·642ms
-  - 🇺🇸美国·657ms
-  - 🇳🇱荷兰·693ms
-  - 🇺🇸美国·958ms
-  - 🇷🇺俄罗斯·1029ms
-  - 🇺🇸美国·1049ms
-  - 🇺🇸美国·1066ms
-  - 🇺🇸美国·1103ms
-  - 🇺🇸美国·1224ms
-  - 🇺🇸美国·1250ms
-  - 🇺🇸美国·1266ms
-  - 🇺🇸美国·1268ms
-  - 🇺🇸美国·1439ms
-  - 🇷🇺俄罗斯·1480ms
-  - 🇺🇸美国·1645ms
-  - 🇺🇸美国·1703ms
-  - 🇧🇷巴西·1760ms
-  - 🇺🇸美国·1804ms
-  - 🇺🇸美国·1811ms
-  - 🇺🇸美国·1842ms
-  - 🇺🇸美国·2076ms
-  - 🇸🇬新加坡·2105ms
-  - 🇺🇸美国·2130ms
-  - 🇺🇸美国·2215ms
-  - 🇸🇬新加坡·2304ms
-  - 🇺🇸美国·2357ms
-  - 🇩🇪德国·2486ms
-  - 🇺🇸美国·2726ms
-  - 🇨🇦加拿大·2753ms
-  - 🇺🇸美国·2864ms
-  - 🇺🇸美国·2921ms
-  - 🇺🇸美国·2955ms
-  - 🇺🇸美国·3051ms
-  - 🇺🇸美国·3141ms
-  - 🇺🇸美国·3473ms
-  - 🇭🇰香港·3958ms
+  - 🇹🇼台湾·345ms
+  - 🇲🇾马来·479ms
+  - 🇲🇾马来·483ms
+  - 🇮🇪爱尔兰·528ms
+  - 🇳🇱荷兰·536ms
+  - 🇳🇱荷兰·547ms
+  - 🇳🇱荷兰·555ms
+  - 🇳🇱荷兰·597ms
+  - 🇺🇸美国·642ms
+  - 🇺🇸美国·644ms
+  - 🇺🇸美国·650ms
+  - 🇺🇸美国·653ms
+  - 🇳🇱荷兰·655ms
+  - 🇩🇪德国·668ms
+  - 🇭🇰香港·745ms
+  - 🇺🇸美国·768ms
+  - 🇭🇰香港·806ms
+  - 🇺🇸美国·917ms
+  - 🇺🇸美国·957ms
+  - 🇧🇷巴西·1015ms
+  - 🇦🇺澳洲·1050ms
+  - 🇺🇸美国·1150ms
+  - 🇨🇦加拿大·1277ms
+  - 🇭🇰香港·1345ms
+  - 🇨🇦加拿大·1381ms
+  - 🇳🇱荷兰·1577ms
+  - 🇳🇱荷兰·1581ms
+  - 🇳🇱荷兰·1591ms
+  - 🇳🇱荷兰·1597ms
+  - 🇳🇱荷兰·1597ms·2
+  - 🇷🇺俄罗斯·2859ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
