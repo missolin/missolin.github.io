@@ -35,21 +35,15 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·549ms
+- name: 🇭🇰香港·495ms
   type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·553ms
+  server: 38.207.142.92
+  port: 3443
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+- name: 🇳🇱荷兰·565ms
   type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·571ms
-  type: ss
-  server: 202.50.253.99
+  server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -59,150 +53,71 @@ proxies:
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·584ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·585ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·595ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·596ms
+- name: 🇳🇱荷兰·598ms
   type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇺俄罗斯·905ms
-  type: vless
-  server: 81.177.219.9
-  port: 443
-  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
-  tls: true
-  servername: qospnctxoflmacqsro.fcloudservices.site
-  network: tcp
-- name: 🇨🇦加拿大·1266ms
-  type: vless
-  server: 162.159.152.4
-  port: 443
-  uuid: 8d42d29a-ed53-4684-a9ff-6b33826149de
-  tls: true
-  servername: aio.eth0.dpdns.org
-  network: ws
-  ws-opts:
-    path: /aioproxybot/94.23.144.99-2053
-    headers:
-      Host: aio.eth0.dpdns.org
-- name: 🇳🇱荷兰·1404ms
+- name: 🇳🇱荷兰·603ms
   type: ss
-  server: 202.50.253.81
+  server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·1445ms
+- name: 🇳🇱荷兰·603ms·2
   type: ss
-  server: 47.254.183.65
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇳🇱荷兰·2556ms
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·610ms
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·623ms
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·2635ms
-  type: vless
-  server: cloudzy.tvbs747.eu.cc
-  port: 443
-  uuid: 3efb8794-e226-4e87-a3df-0eddf5f5b17d
-  tls: true
-  servername: cloudzy.tvbs747.eu.cc
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: cloudzy.tvbs747.eu.cc
-- name: 🇳🇱荷兰·3108ms
-  type: hysteria2
-  server: 89.40.70.197
-  port: 443
-  password: a4b069f8-c87a-424a-a196-46743963f06c
-  sni: big2.cf-data-sync.ru
-  skip-cert-verify: false
-- name: 🇬🇧英国·3444ms
-  type: vless
-  server: 31.77.131.6
-  port: 443
-  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
-  tls: true
-  servername: nl6.mmgse.dynv6.net
-  network: ws
-  ws-opts:
-    path: /e7b3f2a1
-    headers:
-      Host: nl6.mmgse.dynv6.net
-- name: 🇩🇪德国·4426ms
+- name: 🇳🇱荷兰·667ms
   type: ss
-  server: 47.254.149.216
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·549ms
-  - 🇳🇱荷兰·553ms
-  - 🇳🇱荷兰·571ms
+  - 🇭🇰香港·495ms
+  - 🇳🇱荷兰·565ms
   - 🇳🇱荷兰·575ms
-  - 🇳🇱荷兰·584ms
-  - 🇳🇱荷兰·585ms
-  - 🇳🇱荷兰·595ms
-  - 🇳🇱荷兰·596ms
-  - 🇷🇺俄罗斯·905ms
-  - 🇨🇦加拿大·1266ms
-  - 🇳🇱荷兰·1404ms
-  - 🇩🇪德国·1445ms
-  - 🇳🇱荷兰·2556ms
-  - 🇺🇸美国·2635ms
-  - 🇳🇱荷兰·3108ms
-  - 🇬🇧英国·3444ms
-  - 🇩🇪德国·4426ms
+  - 🇳🇱荷兰·598ms
+  - 🇳🇱荷兰·603ms
+  - 🇳🇱荷兰·603ms·2
+  - 🇳🇱荷兰·610ms
+  - 🇳🇱荷兰·623ms
+  - 🇳🇱荷兰·667ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·549ms
-  - 🇳🇱荷兰·553ms
-  - 🇳🇱荷兰·571ms
+  - 🇭🇰香港·495ms
+  - 🇳🇱荷兰·565ms
   - 🇳🇱荷兰·575ms
-  - 🇳🇱荷兰·584ms
-  - 🇳🇱荷兰·585ms
-  - 🇳🇱荷兰·595ms
-  - 🇳🇱荷兰·596ms
-  - 🇷🇺俄罗斯·905ms
-  - 🇨🇦加拿大·1266ms
-  - 🇳🇱荷兰·1404ms
-  - 🇩🇪德国·1445ms
-  - 🇳🇱荷兰·2556ms
-  - 🇺🇸美国·2635ms
-  - 🇳🇱荷兰·3108ms
-  - 🇬🇧英国·3444ms
-  - 🇩🇪德国·4426ms
+  - 🇳🇱荷兰·598ms
+  - 🇳🇱荷兰·603ms
+  - 🇳🇱荷兰·603ms·2
+  - 🇳🇱荷兰·610ms
+  - 🇳🇱荷兰·623ms
+  - 🇳🇱荷兰·667ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
