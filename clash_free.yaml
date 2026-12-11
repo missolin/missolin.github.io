@@ -35,126 +35,107 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·561ms
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·567ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·575ms
+- name: 🇳🇱荷兰·585ms
   type: ss
   server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·582ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·586ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·590ms
+- name: 🇳🇱荷兰·617ms
   type: ss
   server: 202.50.253.27
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·608ms
+- name: 🇳🇱荷兰·621ms
   type: ss
-  server: 202.50.253.18
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·613ms
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·632ms
-  type: ss
-  server: leviko-it5734.shopingggg.ir
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1419ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·1547ms
-  type: vless
-  server: aisplay.ais.co.th
-  port: 80
-  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
-  tls: false
-  network: ws
-  ws-opts:
-    path: /zaya
-    headers:
-      Host: d18hybc8il36ui.cloudfront.net
-- name: 🇳🇱荷兰·1619ms
+- name: 🇺🇸美国·1029ms
+  type: hysteria2
+  server: uk-tube-01.stre4m.net
+  port: 13337
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  sni: mother-earth.fyi
+  skip-cert-verify: true
+- name: 🇳🇱荷兰·1476ms
   type: ss
   server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪德国·2885ms
+- name: 🇳🇱荷兰·1810ms
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 4a677799-92e2-41bf-88be-b84edfe2820a
+  tls: true
+  servername: api.adhara.gripe
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🇺🇸美国·1969ms
+  type: vless
+  server: 172.66.40.229
+  port: 2096
+  uuid: cb6f889c-bce3-40c8-a0a7-271c7fd1a80d
+  tls: true
+  servername: premium.sahanwickramasinghedev.me
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: premium.sahanwickramasinghedev.me
+- name: 🇳🇱荷兰·2419ms
   type: ss
-  server: 18.195.253.192
-  port: 443
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬新加坡·4726ms
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  skip-cert-verify: true
+- name: 🇳🇱荷兰·4968ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·561ms
-  - 🇳🇱荷兰·567ms
-  - 🇳🇱荷兰·575ms
-  - 🇳🇱荷兰·582ms
-  - 🇳🇱荷兰·586ms
-  - 🇳🇱荷兰·590ms
-  - 🇳🇱荷兰·608ms
-  - 🇳🇱荷兰·613ms
-  - 🇳🇱荷兰·632ms
-  - 🇳🇱荷兰·1419ms
-  - 🇺🇸美国·1547ms
-  - 🇳🇱荷兰·1619ms
-  - 🇩🇪德国·2885ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·617ms
+  - 🇳🇱荷兰·621ms
+  - 🇺🇸美国·1029ms
+  - 🇳🇱荷兰·1476ms
+  - 🇳🇱荷兰·1810ms
+  - 🇺🇸美国·1969ms
+  - 🇳🇱荷兰·2419ms
+  - 🇸🇬新加坡·4726ms
+  - 🇳🇱荷兰·4968ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·561ms
-  - 🇳🇱荷兰·567ms
-  - 🇳🇱荷兰·575ms
-  - 🇳🇱荷兰·582ms
-  - 🇳🇱荷兰·586ms
-  - 🇳🇱荷兰·590ms
-  - 🇳🇱荷兰·608ms
-  - 🇳🇱荷兰·613ms
-  - 🇳🇱荷兰·632ms
-  - 🇳🇱荷兰·1419ms
-  - 🇺🇸美国·1547ms
-  - 🇳🇱荷兰·1619ms
-  - 🇩🇪德国·2885ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·617ms
+  - 🇳🇱荷兰·621ms
+  - 🇺🇸美国·1029ms
+  - 🇳🇱荷兰·1476ms
+  - 🇳🇱荷兰·1810ms
+  - 🇺🇸美国·1969ms
+  - 🇳🇱荷兰·2419ms
+  - 🇸🇬新加坡·4726ms
+  - 🇳🇱荷兰·4968ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
