@@ -35,63 +35,69 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·540ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·552ms
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·561ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·563ms
-  type: ss
-  server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·571ms
+- name: 🇳🇱荷兰·556ms
   type: ss
   server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·573ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·578ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·590ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1383ms
+- name: 🇳🇱荷兰·575ms
   type: ss
   server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1547ms
+- name: 🇳🇱荷兰·599ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1560ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·2180ms
+  type: vless
+  server: d3o03cukaajh88.cloudfront.net
+  port: 443
+  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
+  tls: true
+  servername: d3o03cukaajh88.cloudfront.net
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: d3o03cukaajh88.cloudfront.net
+- name: 🇳🇱荷兰·2389ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·3214ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·3223ms
   type: ss
   server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·4411ms
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·4560ms
+  type: ss
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -100,32 +106,32 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·540ms
-  - 🇳🇱荷兰·552ms
-  - 🇳🇱荷兰·561ms
-  - 🇳🇱荷兰·563ms
-  - 🇳🇱荷兰·571ms
-  - 🇳🇱荷兰·573ms
-  - 🇳🇱荷兰·578ms
-  - 🇳🇱荷兰·590ms
-  - 🇳🇱荷兰·1383ms
-  - 🇳🇱荷兰·1547ms
+  - 🇳🇱荷兰·556ms
+  - 🇳🇱荷兰·575ms
+  - 🇳🇱荷兰·599ms
+  - 🇳🇱荷兰·1560ms
+  - 🇺🇸美国·2180ms
+  - 🇳🇱荷兰·2389ms
+  - 🇳🇱荷兰·3214ms
+  - 🇳🇱荷兰·3223ms
+  - 🇳🇱荷兰·4411ms
+  - 🇳🇱荷兰·4560ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·540ms
-  - 🇳🇱荷兰·552ms
-  - 🇳🇱荷兰·561ms
-  - 🇳🇱荷兰·563ms
-  - 🇳🇱荷兰·571ms
-  - 🇳🇱荷兰·573ms
-  - 🇳🇱荷兰·578ms
-  - 🇳🇱荷兰·590ms
-  - 🇳🇱荷兰·1383ms
-  - 🇳🇱荷兰·1547ms
+  - 🇳🇱荷兰·556ms
+  - 🇳🇱荷兰·575ms
+  - 🇳🇱荷兰·599ms
+  - 🇳🇱荷兰·1560ms
+  - 🇺🇸美国·2180ms
+  - 🇳🇱荷兰·2389ms
+  - 🇳🇱荷兰·3214ms
+  - 🇳🇱荷兰·3223ms
+  - 🇳🇱荷兰·4411ms
+  - 🇳🇱荷兰·4560ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
