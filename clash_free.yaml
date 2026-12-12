@@ -35,103 +35,182 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·556ms
+- name: 🇺🇸美国·489ms
   type: ss
-  server: 202.50.253.54
-  port: 19999
+  server: 199.127.152.69
+  port: 8388
   cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·575ms
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·599ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1560ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·2180ms
-  type: vless
-  server: d3o03cukaajh88.cloudfront.net
-  port: 443
-  uuid: 2647a7d7-a909-44b4-a670-684620df1c3a
-  tls: true
-  servername: d3o03cukaajh88.cloudfront.net
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: d3o03cukaajh88.cloudfront.net
-- name: 🇳🇱荷兰·2389ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·3214ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·3223ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·4411ms
+  password: sJFGoLR6iAbtC08B
+- name: 🇳🇱荷兰·542ms
   type: ss
   server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·4560ms
+- name: 🇳🇱荷兰·556ms
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·563ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇹🇷土耳其·578ms
+  type: ss
+  server: 194.87.41.84
+  port: 8388
+  cipher: aes-256-gcm
+  password: MpM6Z3u1zVnFjl6h
+- name: 🇳🇱荷兰·614ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·620ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·626ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·649ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·663ms
   type: ss
   server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇪🇸西班牙·709ms
+  type: ss
+  server: 194.87.23.13
+  port: 8388
+  cipher: aes-256-gcm
+  password: F5nlhAUViBoxeX43
+- name: 🇭🇰香港·714ms
+  type: ss
+  server: 212.192.12.120
+  port: 8388
+  cipher: aes-256-gcm
+  password: zSunMiUr7ietj7Fr
+- name: 🇫🇷法国·785ms
+  type: ss
+  server: 15.237.95.41
+  port: 443
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+- name: 🇳🇱荷兰·822ms
+  type: vless
+  server: 165.231.104.218
+  port: 8443
+  uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+  tls: true
+  servername: api-v2.adhara.gripe
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🇳🇱荷兰·1565ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·1609ms
+  type: vless
+  server: mintleaf.moltex.click
+  port: 443
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  tls: true
+  servername: mintleaf.moltex.click
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: mintleaf.moltex.click
+- name: 🇷🇺俄罗斯·1797ms
+  type: vless
+  server: ntl.vmagnum.win
+  port: 8443
+  uuid: 842932c4-0abc-49b0-8110-9a0f5340f6dd
+  tls: true
+  servername: api.adhara.gripe
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🇳🇱荷兰·2643ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺俄罗斯·2781ms
+  type: hysteria2
+  server: 188.225.38.181
+  port: 443
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  sni: www.godotengine.org
+  skip-cert-verify: true
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
+  - 🇺🇸美国·489ms
+  - 🇳🇱荷兰·542ms
   - 🇳🇱荷兰·556ms
-  - 🇳🇱荷兰·575ms
-  - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·1560ms
-  - 🇺🇸美国·2180ms
-  - 🇳🇱荷兰·2389ms
-  - 🇳🇱荷兰·3214ms
-  - 🇳🇱荷兰·3223ms
-  - 🇳🇱荷兰·4411ms
-  - 🇳🇱荷兰·4560ms
+  - 🇳🇱荷兰·563ms
+  - 🇹🇷土耳其·578ms
+  - 🇳🇱荷兰·614ms
+  - 🇳🇱荷兰·620ms
+  - 🇳🇱荷兰·626ms
+  - 🇳🇱荷兰·649ms
+  - 🇳🇱荷兰·663ms
+  - 🇪🇸西班牙·709ms
+  - 🇭🇰香港·714ms
+  - 🇫🇷法国·785ms
+  - 🇳🇱荷兰·822ms
+  - 🇳🇱荷兰·1565ms
+  - 🇺🇸美国·1609ms
+  - 🇷🇺俄罗斯·1797ms
+  - 🇳🇱荷兰·2643ms
+  - 🇷🇺俄罗斯·2781ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
+  - 🇺🇸美国·489ms
+  - 🇳🇱荷兰·542ms
   - 🇳🇱荷兰·556ms
-  - 🇳🇱荷兰·575ms
-  - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·1560ms
-  - 🇺🇸美国·2180ms
-  - 🇳🇱荷兰·2389ms
-  - 🇳🇱荷兰·3214ms
-  - 🇳🇱荷兰·3223ms
-  - 🇳🇱荷兰·4411ms
-  - 🇳🇱荷兰·4560ms
+  - 🇳🇱荷兰·563ms
+  - 🇹🇷土耳其·578ms
+  - 🇳🇱荷兰·614ms
+  - 🇳🇱荷兰·620ms
+  - 🇳🇱荷兰·626ms
+  - 🇳🇱荷兰·649ms
+  - 🇳🇱荷兰·663ms
+  - 🇪🇸西班牙·709ms
+  - 🇭🇰香港·714ms
+  - 🇫🇷法国·785ms
+  - 🇳🇱荷兰·822ms
+  - 🇳🇱荷兰·1565ms
+  - 🇺🇸美国·1609ms
+  - 🇷🇺俄罗斯·1797ms
+  - 🇳🇱荷兰·2643ms
+  - 🇷🇺俄罗斯·2781ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
