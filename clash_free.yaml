@@ -35,39 +35,109 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·667ms
+- name: 🇯🇵日本·204ms
+  type: ss
+  server: 13.231.222.151
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇯🇵日本·210ms
+  type: ss
+  server: 13.114.133.3
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇯🇵日本·214ms
+  type: ss
+  server: 43.206.212.100
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇰🇷韩国·279ms
+  type: ss
+  server: 3.38.108.70
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸美国·424ms
+  type: ss
+  server: 47.251.252.188
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸美国·501ms
+  type: ss
+  server: 3.15.21.206
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸美国·519ms
+  type: ss
+  server: 18.225.77.180
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇳🇱荷兰·580ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·585ms
+  type: ss
+  server: 202.50.253.90
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·589ms
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·591ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·596ms
   type: ss
   server: 202.50.253.63
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·917ms
-  type: hysteria2
-  server: 128.254.186.113
-  port: 13337
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  sni: mother-earth.fyi
-  skip-cert-verify: false
-- name: 🇸🇬新加坡·2214ms
+- name: 🇳🇱荷兰·611ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·694ms
+  type: vmess
+  server: riality-germany4-cc.gamelip.ir
+  port: 110
+  uuid: 4ee7fb31-f719-42ef-86c2-f482b701e53d
+  alterId: 0
+  cipher: auto
+  tls: false
+- name: 🇸🇬新加坡·757ms
   type: trojan
   server: sclass-c2.catcat321.com
   port: 20003
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   sni: hk.catxstar.com
   skip-cert-verify: false
-- name: 🇳🇱荷兰·2430ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·2456ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·2458ms
+- name: 🇧🇷巴西·893ms
+  type: vless
+  server: rn.q1t.fun
+  port: 443
+  uuid: 6b8c81fc-a8a8-4888-b063-163b35eb93d5
+  tls: true
+  servername: rn.q1t.fun
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🇳🇱荷兰·903ms
   type: vless
   server: 165.231.104.218
   port: 8443
@@ -76,80 +146,78 @@ proxies:
   servername: api-v2.adhara.gripe
   flow: xtls-rprx-vision
   network: tcp
-- name: 🇪🇸西班牙·2738ms
-  type: hysteria2
-  server: 31.58.118.183
-  port: 443
-  password: cf4bb54a-7b88-4edf-962b-8068c7ecfffa
-  sni: dc1.evilnet.lat
-  skip-cert-verify: true
-- name: 🇩🇪德国·3129ms
+- name: 🇳🇱荷兰·1116ms
   type: vless
-  server: 52.84.222.33
-  port: 443
-  uuid: c3a8fe3a-5203-44dd-b301-28815e71dcf6
+  server: eurocast.work
+  port: 26060
+  uuid: 4677902c-a62c-4060-bf26-cbf03b125971
   tls: true
-  servername: d2cm0e01u53o0i.cloudfront.net
-  network: ws
-  ws-opts:
-    headers:
-      Host: d2cm0e01u53o0i.cloudfront.net
-- name: 🇳🇱荷兰·3490ms
+  servername: eurocast.work
+  flow: xtls-rprx-vision
+  network: raw
+- name: 🇳🇱荷兰·2389ms
   type: ss
-  server: 202.50.253.45
+  server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·3914ms
+- name: 🇳🇱荷兰·2916ms
   type: ss
-  server: 202.50.253.72
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·4845ms
-  type: vless
-  server: 172.67.74.177
-  port: 2083
-  uuid: bd6c11e0-0233-4fb1-ba97-8d5f16d7155f
-  tls: true
-  servername: site.check-looks.space
-  network: ws
-  ws-opts:
-    headers:
-      Host: site.check-looks.space
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·667ms
-  - 🇺🇸美国·917ms
-  - 🇸🇬新加坡·2214ms
-  - 🇳🇱荷兰·2430ms
-  - 🇳🇱荷兰·2456ms
-  - 🇳🇱荷兰·2458ms
-  - 🇪🇸西班牙·2738ms
-  - 🇩🇪德国·3129ms
-  - 🇳🇱荷兰·3490ms
-  - 🇳🇱荷兰·3914ms
-  - 🇺🇸美国·4845ms
+  - 🇯🇵日本·204ms
+  - 🇯🇵日本·210ms
+  - 🇯🇵日本·214ms
+  - 🇰🇷韩国·279ms
+  - 🇺🇸美国·424ms
+  - 🇺🇸美国·501ms
+  - 🇺🇸美国·519ms
+  - 🇳🇱荷兰·580ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·589ms
+  - 🇳🇱荷兰·591ms
+  - 🇳🇱荷兰·596ms
+  - 🇳🇱荷兰·611ms
+  - 🇺🇸美国·694ms
+  - 🇸🇬新加坡·757ms
+  - 🇧🇷巴西·893ms
+  - 🇳🇱荷兰·903ms
+  - 🇳🇱荷兰·1116ms
+  - 🇳🇱荷兰·2389ms
+  - 🇳🇱荷兰·2916ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·667ms
-  - 🇺🇸美国·917ms
-  - 🇸🇬新加坡·2214ms
-  - 🇳🇱荷兰·2430ms
-  - 🇳🇱荷兰·2456ms
-  - 🇳🇱荷兰·2458ms
-  - 🇪🇸西班牙·2738ms
-  - 🇩🇪德国·3129ms
-  - 🇳🇱荷兰·3490ms
-  - 🇳🇱荷兰·3914ms
-  - 🇺🇸美国·4845ms
+  - 🇯🇵日本·204ms
+  - 🇯🇵日本·210ms
+  - 🇯🇵日本·214ms
+  - 🇰🇷韩国·279ms
+  - 🇺🇸美国·424ms
+  - 🇺🇸美国·501ms
+  - 🇺🇸美国·519ms
+  - 🇳🇱荷兰·580ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·589ms
+  - 🇳🇱荷兰·591ms
+  - 🇳🇱荷兰·596ms
+  - 🇳🇱荷兰·611ms
+  - 🇺🇸美国·694ms
+  - 🇸🇬新加坡·757ms
+  - 🇧🇷巴西·893ms
+  - 🇳🇱荷兰·903ms
+  - 🇳🇱荷兰·1116ms
+  - 🇳🇱荷兰·2389ms
+  - 🇳🇱荷兰·2916ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
