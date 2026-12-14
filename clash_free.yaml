@@ -35,76 +35,68 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇺🇸美国·498ms
+- name: 🇳🇱荷兰·572ms
   type: ss
-  server: 47.251.252.188
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇳🇱荷兰·588ms
-  type: ss
-  server: 202.50.253.90
+  server: 202.50.253.54
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·590ms
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·594ms
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·599ms
+- name: 🇳🇱荷兰·583ms
   type: ss
   server: 202.50.253.72
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·608ms
+- name: 🇳🇱荷兰·583ms·2
   type: ss
-  server: 202.50.253.36
+  server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·609ms
+- name: 🇳🇱荷兰·591ms
   type: ss
   server: 202.50.253.18
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·633ms
+- name: 🇳🇱荷兰·594ms
   type: ss
-  server: 202.50.253.63
+  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·661ms
+- name: 🇳🇱荷兰·606ms
   type: ss
-  server: 202.50.253.27
+  server: 202.50.253.36
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1591ms
+- name: 🇳🇱荷兰·637ms
   type: ss
   server: 202.50.253.99
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇷🇺俄罗斯·1790ms
+- name: 🇸🇬新加坡·853ms
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇯🇵日本·1021ms
   type: vless
-  server: 188.130.233.23
-  port: 8506
-  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  server: fearfully-tilt.cdn-content.com
+  port: 443
+  uuid: ccd4443d-1e69-44c5-a370-b37e94db4b41
   tls: true
-  servername: loravu.karzino-connected.com
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇷🇺俄罗斯·1801ms
+  servername: fearfully-tilt.cdn-content.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: fearfully-tilt.cdn-content.com
+- name: 🇷🇺俄罗斯·1021ms
   type: vless
   server: 188.130.139.13
   port: 8506
@@ -113,81 +105,117 @@ proxies:
   servername: figuno.karzino-connected.com
   flow: xtls-rprx-vision
   network: tcp
-- name: 🇸🇬新加坡·2544ms
-  type: hysteria2
-  server: sing-vlh.w-mebel.pro
+- name: 🇳🇱荷兰·1075ms
+  type: vless
+  server: 144.31.174.7
+  port: 2083
+  uuid: 07366ea6-4e9c-4ed9-a897-e0854ad69151
+  tls: true
+  servername: onecloudstream.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: onecloudstream.com
+- name: 🇺🇸美国·1139ms
+  type: vless
+  server: 140.225.209.173
+  port: 2083
+  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
+  tls: true
+  servername: speedtestmark.com
+  network: ws
+  ws-opts:
+    path: /vless-ws
+    headers:
+      Host: speedtestmark.com
+- name: 🇷🇺俄罗斯·1515ms
+  type: vless
+  server: cedar74.tidecanvas.top
   port: 443
-  password: f5d3b0f1-3b46-4d59-ba42-21de9c4b5171
-  sni: hy-direct-sg.w-mebel.pro
-  skip-cert-verify: false
-- name: 🇳🇱荷兰·3562ms
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  tls: true
+  servername: cedar74.tidecanvas.top
+  network: ws
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
+- name: 🇳🇱荷兰·1590ms
   type: ss
-  server: 202.50.253.54
+  server: 202.50.253.45
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·3573ms
+- name: 🇳🇱荷兰·1594ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·1610ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇸美国·2122ms
   type: vless
-  server: 104.17.145.145
-  port: 443
-  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  server: cf.meiqiu816.top
+  port: 2083
+  uuid: cf9b375b-0eff-4762-b312-1ed73c051940
   tls: true
-  servername: youtube-user1980ai.894565.xyz
+  servername: cf.meiqiu816.top
   network: ws
   ws-opts:
-    path: /youtube-user1980ai
+    path: /cfws
     headers:
-      Host: youtube-user1980ai.894565.xyz
-- name: 🇸🇬新加坡·3898ms
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
+      Host: cf.meiqiu816.top
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇺🇸美国·498ms
-  - 🇳🇱荷兰·588ms
-  - 🇳🇱荷兰·590ms
+  - 🇳🇱荷兰·572ms
+  - 🇳🇱荷兰·583ms
+  - 🇳🇱荷兰·583ms·2
+  - 🇳🇱荷兰·591ms
   - 🇳🇱荷兰·594ms
-  - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·608ms
-  - 🇳🇱荷兰·609ms
-  - 🇳🇱荷兰·633ms
-  - 🇳🇱荷兰·661ms
-  - 🇳🇱荷兰·1591ms
-  - 🇷🇺俄罗斯·1790ms
-  - 🇷🇺俄罗斯·1801ms
-  - 🇸🇬新加坡·2544ms
-  - 🇳🇱荷兰·3562ms
-  - 🇺🇸美国·3573ms
-  - 🇸🇬新加坡·3898ms
+  - 🇳🇱荷兰·606ms
+  - 🇳🇱荷兰·637ms
+  - 🇸🇬新加坡·853ms
+  - 🇯🇵日本·1021ms
+  - 🇷🇺俄罗斯·1021ms
+  - 🇳🇱荷兰·1075ms
+  - 🇺🇸美国·1139ms
+  - 🇷🇺俄罗斯·1515ms
+  - 🇳🇱荷兰·1590ms
+  - 🇳🇱荷兰·1594ms
+  - 🇳🇱荷兰·1610ms
+  - 🇺🇸美国·2122ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇺🇸美国·498ms
-  - 🇳🇱荷兰·588ms
-  - 🇳🇱荷兰·590ms
+  - 🇳🇱荷兰·572ms
+  - 🇳🇱荷兰·583ms
+  - 🇳🇱荷兰·583ms·2
+  - 🇳🇱荷兰·591ms
   - 🇳🇱荷兰·594ms
-  - 🇳🇱荷兰·599ms
-  - 🇳🇱荷兰·608ms
-  - 🇳🇱荷兰·609ms
-  - 🇳🇱荷兰·633ms
-  - 🇳🇱荷兰·661ms
-  - 🇳🇱荷兰·1591ms
-  - 🇷🇺俄罗斯·1790ms
-  - 🇷🇺俄罗斯·1801ms
-  - 🇸🇬新加坡·2544ms
-  - 🇳🇱荷兰·3562ms
-  - 🇺🇸美国·3573ms
-  - 🇸🇬新加坡·3898ms
+  - 🇳🇱荷兰·606ms
+  - 🇳🇱荷兰·637ms
+  - 🇸🇬新加坡·853ms
+  - 🇯🇵日本·1021ms
+  - 🇷🇺俄罗斯·1021ms
+  - 🇳🇱荷兰·1075ms
+  - 🇺🇸美国·1139ms
+  - 🇷🇺俄罗斯·1515ms
+  - 🇳🇱荷兰·1590ms
+  - 🇳🇱荷兰·1594ms
+  - 🇳🇱荷兰·1610ms
+  - 🇺🇸美国·2122ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
