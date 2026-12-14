@@ -35,116 +35,84 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇲🇾马来·482ms
-  type: ss
-  server: 47.250.112.63
-  port: 443
-  cipher: aes-256-cfb
-  password: amazonskr05
-- name: 🇳🇱荷兰·555ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·562ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·628ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·667ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·668ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·672ms
-  type: ss
-  server: 202.50.253.81
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇱🇹立陶宛·866ms
-  type: vless
-  server: 88.216.127.89
-  port: 443
-  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
-  tls: true
-  servername: app.streamru19.net
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇳🇱荷兰·1439ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1443ms
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1454ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·2498ms
+- name: 🇳🇱荷兰·643ms
   type: ss
   server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇷🇺俄罗斯·1323ms
+  type: vless
+  server: 188.130.139.13
+  port: 8506
+  uuid: 878df5a3-3743-433b-b8cf-8120fc62000b
+  tls: true
+  servername: figuno.karzino-connected.com
+  flow: xtls-rprx-vision
+  network: tcp
+- name: 🇳🇱荷兰·1609ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇸🇬新加坡·1891ms
+  type: hysteria2
+  server: sing-vlh.w-mebel.pro
+  port: 443
+  password: f5d3b0f1-3b46-4d59-ba42-21de9c4b5171
+  sni: hy-direct-sg.w-mebel.pro
+  skip-cert-verify: false
+- name: 🇲🇾马来·2497ms
+  type: ss
+  server: 47.250.112.63
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇸🇬新加坡·2683ms
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇷🇺俄罗斯·3586ms
+  type: vless
+  server: 146.185.242.74
+  port: 443
+  uuid: ac1b4994-a9db-4b34-a5d6-70fcd0591b0a
+  tls: true
+  servername: cedar74.tidecanvas.top
+  network: ws
+  ws-opts:
+    path: /api/wash/v74-de
+    headers:
+      Host: cedar74.tidecanvas.top
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇲🇾马来·482ms
-  - 🇳🇱荷兰·555ms
-  - 🇳🇱荷兰·562ms
-  - 🇳🇱荷兰·628ms
-  - 🇳🇱荷兰·667ms
-  - 🇳🇱荷兰·668ms
-  - 🇳🇱荷兰·672ms
-  - 🇱🇹立陶宛·866ms
-  - 🇳🇱荷兰·1439ms
-  - 🇳🇱荷兰·1443ms
-  - 🇳🇱荷兰·1454ms
-  - 🇳🇱荷兰·2498ms
+  - 🇳🇱荷兰·643ms
+  - 🇷🇺俄罗斯·1323ms
+  - 🇳🇱荷兰·1609ms
+  - 🇸🇬新加坡·1891ms
+  - 🇲🇾马来·2497ms
+  - 🇸🇬新加坡·2683ms
+  - 🇷🇺俄罗斯·3586ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇲🇾马来·482ms
-  - 🇳🇱荷兰·555ms
-  - 🇳🇱荷兰·562ms
-  - 🇳🇱荷兰·628ms
-  - 🇳🇱荷兰·667ms
-  - 🇳🇱荷兰·668ms
-  - 🇳🇱荷兰·672ms
-  - 🇱🇹立陶宛·866ms
-  - 🇳🇱荷兰·1439ms
-  - 🇳🇱荷兰·1443ms
-  - 🇳🇱荷兰·1454ms
-  - 🇳🇱荷兰·2498ms
+  - 🇳🇱荷兰·643ms
+  - 🇷🇺俄罗斯·1323ms
+  - 🇳🇱荷兰·1609ms
+  - 🇸🇬新加坡·1891ms
+  - 🇲🇾马来·2497ms
+  - 🇸🇬新加坡·2683ms
+  - 🇷🇺俄罗斯·3586ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
