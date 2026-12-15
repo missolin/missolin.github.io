@@ -35,115 +35,9 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·595ms
+- name: 🇳🇱荷兰·602ms
   type: ss
   server: 202.50.253.90
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·598ms
-  type: ss
-  server: 202.50.253.99
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·627ms
-  type: ss
-  server: 202.50.253.27
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·630ms
-  type: ss
-  server: 202.50.253.63
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·630ms·2
-  type: ss
-  server: 202.50.253.45
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·712ms
-  type: ss
-  server: 202.50.253.36
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·1141ms
-  type: vless
-  server: 140.225.209.173
-  port: 2083
-  uuid: c89b038d-0aff-474f-aa66-c2e0936e1132
-  tls: true
-  servername: speedtestmark.com
-  network: ws
-  ws-opts:
-    path: /vless-ws
-    headers:
-      Host: speedtestmark.com
-- name: 🇸🇬新加坡·1336ms
-  type: trojan
-  server: sclass-c2.catcat321.com
-  port: 20003
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  sni: hk.catxstar.com
-  skip-cert-verify: false
-- name: 🇳🇱荷兰·1458ms
-  type: ss
-  server: 202.50.253.54
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇳🇱荷兰·1564ms
-  type: ss
-  server: 202.50.253.72
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·1627ms
-  type: vless
-  server: cf.090227.xyz
-  port: 443
-  uuid: 5b374761-e26c-4117-8af8-5c637992fcbf
-  tls: true
-  servername: vls.baiyi.cloudns.org
-  network: ws
-  ws-opts:
-    path: /?ed=2560
-    headers:
-      Host: vls.baiyi.cloudns.org
-- name: 🇳🇱荷兰·1949ms
-  type: ss
-  server: 202.50.253.18
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇺🇸美国·2198ms
-  type: vless
-  server: 172.67.79.160
-  port: 2087
-  uuid: a4a951b9-901d-4db8-8a7d-6df82c4b5c23
-  tls: true
-  servername: cvhpyn.pages.dev
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: cvhpyn.pages.dev
-- name: 🇭🇰香港·2506ms
-  type: vless
-  server: 188.130.231.154
-  port: 443
-  uuid: 7e52bf66-c09a-2139-9b8c-8fe7541ff2dc
-  tls: true
-  servername: entry12.hagrid-connected.com
-  flow: xtls-rprx-vision
-  network: tcp
-- name: 🇳🇱荷兰·3660ms
-  type: ss
-  server: 202.50.253.81
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -152,42 +46,14 @@ proxy-groups:
   type: select
   proxies:
   - ♻️ 自动选择
-  - 🇳🇱荷兰·595ms
-  - 🇳🇱荷兰·598ms
-  - 🇳🇱荷兰·627ms
-  - 🇳🇱荷兰·630ms
-  - 🇳🇱荷兰·630ms·2
-  - 🇳🇱荷兰·712ms
-  - 🇺🇸美国·1141ms
-  - 🇸🇬新加坡·1336ms
-  - 🇳🇱荷兰·1458ms
-  - 🇳🇱荷兰·1564ms
-  - 🇺🇸美国·1627ms
-  - 🇳🇱荷兰·1949ms
-  - 🇺🇸美国·2198ms
-  - 🇭🇰香港·2506ms
-  - 🇳🇱荷兰·3660ms
+  - 🇳🇱荷兰·602ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
-  - 🇳🇱荷兰·595ms
-  - 🇳🇱荷兰·598ms
-  - 🇳🇱荷兰·627ms
-  - 🇳🇱荷兰·630ms
-  - 🇳🇱荷兰·630ms·2
-  - 🇳🇱荷兰·712ms
-  - 🇺🇸美国·1141ms
-  - 🇸🇬新加坡·1336ms
-  - 🇳🇱荷兰·1458ms
-  - 🇳🇱荷兰·1564ms
-  - 🇺🇸美国·1627ms
-  - 🇳🇱荷兰·1949ms
-  - 🇺🇸美国·2198ms
-  - 🇭🇰香港·2506ms
-  - 🇳🇱荷兰·3660ms
+  - 🇳🇱荷兰·602ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
