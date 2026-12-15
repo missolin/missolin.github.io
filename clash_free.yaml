@@ -35,25 +35,213 @@ dns:
     geosite:
     - gfw
 proxies:
-- name: 🇳🇱荷兰·602ms
+- name: 🇳🇱荷兰·581ms
+  type: ss
+  server: 202.50.253.81
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·585ms
   type: ss
   server: 202.50.253.90
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·599ms
+  type: ss
+  server: 202.50.253.63
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·602ms
+  type: ss
+  server: 202.50.253.45
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·603ms
+  type: ss
+  server: 202.50.253.27
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·613ms
+  type: ss
+  server: 202.50.253.54
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·617ms
+  type: ss
+  server: 202.50.253.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·637ms
+  type: ss
+  server: 202.50.253.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·644ms
+  type: ss
+  server: 202.50.253.36
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇳🇱荷兰·670ms
+  type: ss
+  server: leviko-it0342.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦乌克兰·868ms
+  type: vmess
+  server: 178.93.212.231
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸美国·1026ms
+  type: ss
+  server: 47.251.252.188
+  port: 443
+  cipher: aes-256-cfb
+  password: amazonskr05
+- name: 🇺🇸美国·1529ms
+  type: vless
+  server: passgertuntls04.passershopir9803.top
+  port: 443
+  uuid: a049f3d8-e46c-48ce-9dfc-f90aeb2b60a0
+  tls: true
+  servername: passgerdir02.passershopir9803.top
+  network: ws
+  ws-opts:
+    path: /vr1027
+    headers:
+      Host: passgerdir02.passershopir9803.top
+- name: 🇯🇵日本·1625ms
+  type: trojan
+  server: sclass-c2.catcat321.com
+  port: 20003
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  sni: hk.catxstar.com
+  skip-cert-verify: false
+- name: 🇬🇧英国·1772ms
+  type: vmess
+  server: 82.153.62.26
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇦🇪阿联酋·1883ms
+  type: vmess
+  server: 151.247.88.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇬🇧英国·1982ms
+  type: vmess
+  server: 82.153.62.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸美国·2036ms
+  type: vless
+  server: 104.17.145.145
+  port: 443
+  uuid: 49788819-8727-41dc-8b9d-221e45e8ef3c
+  tls: true
+  servername: youtube-user1980ai.894565.xyz
+  network: ws
+  ws-opts:
+    path: /youtube-user1980ai
+    headers:
+      Host: youtube-user1980ai.894565.xyz
+- name: 🇳🇱荷兰·2402ms
+  type: ss
+  server: 202.50.253.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇺🇦乌克兰·2747ms
+  type: ss
+  server: 45.152.167.40
+  port: 42
+  cipher: chacha20-ietf-poly1305
+  password: fn4qmSkSUL64wA26yeKRaA
+- name: 🇬🇧英国·3007ms
+  type: vmess
+  server: 82.153.62.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: 🚀 节点选择
   type: select
   proxies:
   - ♻️ 自动选择
+  - 🇳🇱荷兰·581ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·599ms
   - 🇳🇱荷兰·602ms
+  - 🇳🇱荷兰·603ms
+  - 🇳🇱荷兰·613ms
+  - 🇳🇱荷兰·617ms
+  - 🇳🇱荷兰·637ms
+  - 🇳🇱荷兰·644ms
+  - 🇳🇱荷兰·670ms
+  - 🇺🇦乌克兰·868ms
+  - 🇺🇸美国·1026ms
+  - 🇺🇸美国·1529ms
+  - 🇯🇵日本·1625ms
+  - 🇬🇧英国·1772ms
+  - 🇦🇪阿联酋·1883ms
+  - 🇬🇧英国·1982ms
+  - 🇺🇸美国·2036ms
+  - 🇳🇱荷兰·2402ms
+  - 🇺🇦乌克兰·2747ms
+  - 🇬🇧英国·3007ms
 - name: ♻️ 自动选择
   type: url-test
   url: http://cp.cloudflare.com/generate_204
   interval: 300
   tolerance: 100
   proxies:
+  - 🇳🇱荷兰·581ms
+  - 🇳🇱荷兰·585ms
+  - 🇳🇱荷兰·599ms
   - 🇳🇱荷兰·602ms
+  - 🇳🇱荷兰·603ms
+  - 🇳🇱荷兰·613ms
+  - 🇳🇱荷兰·617ms
+  - 🇳🇱荷兰·637ms
+  - 🇳🇱荷兰·644ms
+  - 🇳🇱荷兰·670ms
+  - 🇺🇦乌克兰·868ms
+  - 🇺🇸美国·1026ms
+  - 🇺🇸美国·1529ms
+  - 🇯🇵日本·1625ms
+  - 🇬🇧英国·1772ms
+  - 🇦🇪阿联酋·1883ms
+  - 🇬🇧英国·1982ms
+  - 🇺🇸美国·2036ms
+  - 🇳🇱荷兰·2402ms
+  - 🇺🇦乌克兰·2747ms
+  - 🇬🇧英国·3007ms
 - name: 🐟 漏网之鱼
   type: select
   proxies:
